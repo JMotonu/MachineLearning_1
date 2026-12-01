@@ -33,3 +33,9 @@ kagglehub/
 
 # Temporary files
 *.log
+
+# Original datasets - keep locally
+data/original/
+
+# Generated train-test datasets - keep locally
+Model_Data/
